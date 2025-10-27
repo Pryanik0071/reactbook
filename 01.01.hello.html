@@ -8,25 +8,30 @@
     <div id="app">
       <!-- здесь будет отображено мое приложение -->
     </div>
+
+    <!-- # Включение библиотеки React -->
     <script src="react/react.js"></script>
+
+    <!-- Дополнение её объектной моделью DOM -->
     <script src="react/react-dom.js"></script>
-    <script></script>
+
     <script>
       ReactDOM.render(
+        // Рендерим этот элемент
         React.createElement(
-          "h1",
+          "h1", // Тэг
           {
             id: "my-heading",
-          },
+          }, // атрибут + значение
           React.createElement(
             "span",
             null,
             "Hello ",
             React.createElement("em", null, "Wonderful ")
           ),
-          " world!"
+          " world!" // Дочерний элемент + может быть другой компонент
         ),
-        document.getElementById("app")
+        document.getElementById("app") // Куда вставляем наш компонент
       );
     </script>
   </body>
